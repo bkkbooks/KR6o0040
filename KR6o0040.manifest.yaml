@@ -1,0 +1,669 @@
+canonical_identifier: bkk:krp/KR6o0040/v1
+canonical_location: https://kanripo.org/bkk/KR6o0040/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 大乘集菩薩學論
+  identifiers:
+    alt_id:
+    - T32n1636
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T32/T32n1636.xml
+    old_id: T32n1636
+  edition:
+    short: bkk
+editions:
+- short: 明
+  label: 明
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit2
+- short: 磧乙-CB
+  label: 磧乙-CB
+  source_xml_id: wit4
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6o0040_000.yaml, hash: 'sha256:9a85346f0b875ca170683de42a8314826a59474adaf1db7fa434657dfcc78f04'}
+  - {seq: 1, filename: KR6o0040_001.yaml, hash: 'sha256:46a42d4f8632132424e0b7cd0da3f8da6683202618b55f59a1c519a6f86626ce'}
+  - {seq: 2, filename: KR6o0040_002.yaml, hash: 'sha256:847df2ad64e22c4c508e983feed87df6c039a39ed001f7d6c833d6419728f618'}
+  - {seq: 3, filename: KR6o0040_003.yaml, hash: 'sha256:2d73d370a18c14329328501b851027d07f81e3399f7636cfc50fd2da0b8c09c8'}
+  - {seq: 4, filename: KR6o0040_004.yaml, hash: 'sha256:1f2e40dd0f006f2fcbdc6d3eff5a02faa9601ed511dc9b855662355374be843e'}
+  - {seq: 5, filename: KR6o0040_005.yaml, hash: 'sha256:7244a1c0b4e8460de1d5b44e7ae31ac2f65a590f86a3f05f003bad2b6723e8b9'}
+  - {seq: 6, filename: KR6o0040_006.yaml, hash: 'sha256:d729f0a9776b2232ec6b89ff94dd167f512c61072c784b72057c67bd2f01fcb1'}
+  - {seq: 7, filename: KR6o0040_007.yaml, hash: 'sha256:4d39b5f7276f73e654cb63821e4ca503142c74cb5a8f325d04412cf615ea7152'}
+  - {seq: 8, filename: KR6o0040_008.yaml, hash: 'sha256:e82f963f5fca30aa90e4726fd588c467374c68865ab9ff4f64b0ab7ed39d09e6'}
+  - {seq: 9, filename: KR6o0040_009.yaml, hash: 'sha256:00ada3b36d810efa826f14d8ca7cc6a26e6eb88da090ade5f9ee8dbbdda4bbd7'}
+  - {seq: 10, filename: KR6o0040_010.yaml, hash: 'sha256:01aa0358a385bd58573de6c47f1cd3bc576a5fdb08c8e9a21150d4ea08586e87'}
+  - {seq: 11, filename: KR6o0040_011.yaml, hash: 'sha256:625fc48e19c7d0276dbc198277cca4d927b36deb4d3522447a482fb4b783f56c'}
+  - {seq: 12, filename: KR6o0040_012.yaml, hash: 'sha256:c1987286de78383649036734008134808775cf11a6741daa6ab9f93a48489c1a'}
+  - {seq: 13, filename: KR6o0040_013.yaml, hash: 'sha256:0e76e1b3ab4467ef088170f5f0721eeafacf42cc87a10a4af0b6b8c303ac9fdc'}
+  - {seq: 14, filename: KR6o0040_014.yaml, hash: 'sha256:8c8d609c4fb1f619dc88821e8229ca5871d422883861356b6d6154658ae01b78'}
+  - {seq: 15, filename: KR6o0040_015.yaml, hash: 'sha256:623750437d29f4903e6e20c48451b44eb73d00b82ca935f92c00643905e5a1b6'}
+  - {seq: 16, filename: KR6o0040_016.yaml, hash: 'sha256:833153119b8464a9389c2ba3a7975714e931139c698fed440ee909f2c6611dcd'}
+  - {seq: 17, filename: KR6o0040_017.yaml, hash: 'sha256:d5e3990d08dd27823ca5540be308ce10a75f360e2ba93327578248a013bb9942'}
+  - {seq: 18, filename: KR6o0040_018.yaml, hash: 'sha256:c4f8ae1bae6def5e775eeeb5f14faadd3be8209453f3a6d69c7a074c6d4b0db3'}
+  - {seq: 19, filename: KR6o0040_019.yaml, hash: 'sha256:a6aedaf3b699ef267209ed260eb39215bf1980d3025ea2848742fa0d7d51eee5'}
+  - {seq: 20, filename: KR6o0040_020.yaml, hash: 'sha256:2eda0267e327d3edd03d468d1425c99fdb0a102286210a95c193f0006f5e4a55'}
+  - {seq: 21, filename: KR6o0040_021.yaml, hash: 'sha256:1ce2e16999d4c2f86048d6d6f24dcc1ee0b10dfb16cad38add67dd0fc989b0c8'}
+  - {seq: 22, filename: KR6o0040_022.yaml, hash: 'sha256:6afb2f8e0817eabccfe5d2a572b27dcdfe48baeaa7e02ba02e0fff8429df6267'}
+  - {seq: 23, filename: KR6o0040_023.yaml, hash: 'sha256:9bc2e8532d1365e2b3cc35be8547f8de144995d12ac625762722d95c2ce6d08d'}
+  - {seq: 24, filename: KR6o0040_024.yaml, hash: 'sha256:296744f306598efc9a17f40897ebece1fd3c023ed7634fd45961482a32bae98c'}
+  - {seq: 25, filename: KR6o0040_025.yaml, hash: 'sha256:de21ef3c1630e67e7617352ec22144350afea41ebca36992c764a57574732c9a'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6o0040_001.markers.yaml, hash: 'sha256:bc8fe5feb0c7ab531a46ca268c585baed513818e56ceb6849b2d784cfb3ba380'}
+  - {seq: 2, role: markers, filename: assets/KR6o0040_002.markers.yaml, hash: 'sha256:7b2dacb216ad6cd74324c4522d8b7892200e3cdbfbc3eec05bbe9fd5e8646ccb'}
+  - {seq: 3, role: markers, filename: assets/KR6o0040_003.markers.yaml, hash: 'sha256:cea9229fb8b58ead2b01010864abbddb5dec8a6cbca8734e01b40ba0f329a669'}
+  - {seq: 4, role: markers, filename: assets/KR6o0040_004.markers.yaml, hash: 'sha256:a30b238464e8b3fd85da8f3034944a4b6f81e46fb0a07225cc3fe4d46e47e786'}
+  - {seq: 5, role: markers, filename: assets/KR6o0040_005.markers.yaml, hash: 'sha256:3411684dbafbb6462cea31ffac8717f09a6a55d1d1992d83e03176ba96186c2e'}
+  - {seq: 6, role: markers, filename: assets/KR6o0040_006.markers.yaml, hash: 'sha256:0e5e8f44233abebca8d61d4134544ad9e0ffbd652291d3041c1533aed639ab86'}
+  - {seq: 7, role: markers, filename: assets/KR6o0040_007.markers.yaml, hash: 'sha256:6d24edb7c14e181a4216aedd52ce7540707fb389d3e646142c1c798ec358b74b'}
+  - {seq: 8, role: markers, filename: assets/KR6o0040_008.markers.yaml, hash: 'sha256:4d5edbc73644a8a4cf07e24d027c18bbfacdfb9243e2b6562172f783d50a3fa1'}
+  - {seq: 9, role: markers, filename: assets/KR6o0040_009.markers.yaml, hash: 'sha256:973b2f358ee5ee9dae38fbbc0830d31f24c69bc7b658f6829d3f3af0063ea957'}
+  - {seq: 10, role: markers, filename: assets/KR6o0040_010.markers.yaml, hash: 'sha256:3afe28162885ff806113a29248b5591ad2cd1a25761cdc28744f3e267e26e048'}
+  - {seq: 11, role: markers, filename: assets/KR6o0040_011.markers.yaml, hash: 'sha256:1f843ba582e3db57140451e68582f1e0af9172edf144732c32314ae4d4d752fd'}
+  - {seq: 12, role: markers, filename: assets/KR6o0040_012.markers.yaml, hash: 'sha256:ca18c797a96aba6006d04d77b0d885243bd1d0e7d3ac502bcf7a23ec61b7cb82'}
+  - {seq: 13, role: markers, filename: assets/KR6o0040_013.markers.yaml, hash: 'sha256:6c6a25d4bf00f77d81ef7704aaf90b3f8057fd361e6acf1bfc61fcd3df312c30'}
+  - {seq: 14, role: markers, filename: assets/KR6o0040_014.markers.yaml, hash: 'sha256:9c3c051944af9e6797e15da5d03c0a6b069c3ceb4f4deabcda6e178e8ee22366'}
+  - {seq: 15, role: markers, filename: assets/KR6o0040_015.markers.yaml, hash: 'sha256:847a8404fba54f64d3dc643e33a87e620b83badfb50a99ff4226dcd121a2b074'}
+  - {seq: 16, role: markers, filename: assets/KR6o0040_016.markers.yaml, hash: 'sha256:2986414604bf0bf7692d11974d2f76658ea7aad815176c6c3732c27012959908'}
+  - {seq: 17, role: markers, filename: assets/KR6o0040_017.markers.yaml, hash: 'sha256:51de7bb67785c7a5d6141f30e54169ddd083841ebb305e5d38df5550df830a94'}
+  - {seq: 18, role: markers, filename: assets/KR6o0040_018.markers.yaml, hash: 'sha256:9e4e9882ea3d4cdd9edd6b9b2affe1575f0b867ea6d6b2f88cec10aee8fa3428'}
+  - {seq: 19, role: markers, filename: assets/KR6o0040_019.markers.yaml, hash: 'sha256:a84850ddcfd0fdd45074f6c781ba250e8544e2e0f06dbeca15536598aae4fe24'}
+  - {seq: 20, role: markers, filename: assets/KR6o0040_020.markers.yaml, hash: 'sha256:f989104a623d6ed311677cd9d0ac06366f6b82b477bf21b63c35b5b37f4e82f6'}
+  - {seq: 21, role: markers, filename: assets/KR6o0040_021.markers.yaml, hash: 'sha256:d01a611fe1d64cb9bbe3e2de8492f13d7ff01bf9562336341ebf5a227ad1b079'}
+  - {seq: 22, role: markers, filename: assets/KR6o0040_022.markers.yaml, hash: 'sha256:00b6d812c582664a9f74b598f86d8d282b7fe447e9cd18575897183ca1b2d1d4'}
+  - {seq: 23, role: markers, filename: assets/KR6o0040_023.markers.yaml, hash: 'sha256:62f7ee123fe35c35bdbe3356613c55d50f616aea1d8723f05fa47466e9999aad'}
+  - {seq: 24, role: markers, filename: assets/KR6o0040_024.markers.yaml, hash: 'sha256:150bb2553a0ef392e410ef19b2b3c3b27d10b79eb1c2f4d4bdace3d10e56062d'}
+  - {seq: 25, role: markers, filename: assets/KR6o0040_025.markers.yaml, hash: 'sha256:e747e305ebe6ecdc9ff1dbae26e66861f6a9888125a0ba96798d964d61d65951'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6o0040_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3974
+  label: 大乘集菩薩學論卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0040_T_001-mulu-1
+    span:
+    - body
+    - 40
+    - 40
+  label: 1 集布施學品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6o0040_T_001-mulu-2
+    span:
+    - body
+    - 40
+    - 40
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6o0040_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 3205
+  label: 大乘集菩薩學論卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6o0040_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 4576
+  label: 大乘集菩薩學論卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6o0040_T_003-mulu-1
+    span:
+    - body
+    - 2790
+    - 2790
+  label: 2 護持正法戒品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6o0040_T_003-mulu-2
+    span:
+    - body
+    - 2790
+    - 2790
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6o0040_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 5324
+  label: 大乘集菩薩學論卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6o0040_T_004-mulu-1
+    span:
+    - body
+    - 802
+    - 802
+  label: 3 護法師品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6o0040_T_004-mulu-2
+    span:
+    - body
+    - 4699
+    - 4699
+  label: 4 空品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6o0040_T_004-mulu-3
+    span:
+    - body
+    - 4699
+    - 4699
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6o0040_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 5519
+  label: 大乘集菩薩學論卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6o0040_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 4367
+  label: 大乘集菩薩學論卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6o0040_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 4301
+  label: 大乘集菩薩學論卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6o0040_T_007-mulu-1
+    span:
+    - body
+    - 575
+    - 575
+  label: 5 集離難戒學品
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6o0040_T_007-mulu-2
+    span:
+    - body
+    - 575
+    - 575
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6o0040_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 5011
+  label: 大乘集菩薩學論卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6o0040_T_008-mulu-1
+    span:
+    - body
+    - 131
+    - 131
+  label: 6 護身品
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6o0040_T_008-mulu-2
+    span:
+    - body
+    - 131
+    - 131
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6o0040_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 4036
+  label: 大乘集菩薩學論卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6o0040_T_009-mulu-1
+    span:
+    - body
+    - 2387
+    - 2387
+  label: 7 護受用福品
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6o0040_T_009-mulu-2
+    span:
+    - body
+    - 2387
+    - 2387
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6o0040_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 3597
+  label: 大乘集菩薩學論卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6o0040_T_010-mulu-1
+    span:
+    - body
+    - 2981
+    - 2981
+  label: 8 清淨品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6o0040_T_010-mulu-2
+    span:
+    - body
+    - 2981
+    - 2981
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6o0040_T_011-juan-start
+    span:
+    - body
+    - 0
+    - 3804
+  label: 大乘集菩薩學論卷第十一
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6o0040_T_012-juan-start
+    span:
+    - body
+    - 0
+    - 3591
+  label: 大乘集菩薩學論卷第十二
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6o0040_T_012-mulu-1
+    span:
+    - body
+    - 815
+    - 815
+  label: 9 忍辱品
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6o0040_T_013-juan-start
+    span:
+    - body
+    - 0
+    - 3329
+  label: 大乘集菩薩學論卷第十三
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6o0040_T_013-mulu-1
+    span:
+    - body
+    - 30
+    - 30
+  label: 10 精進波羅蜜多品
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6o0040_T_013-mulu-2
+    span:
+    - body
+    - 1300
+    - 1300
+  label: 11 說阿蘭若品
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6o0040_T_013-mulu-3
+    span:
+    - body
+    - 1300
+    - 1300
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6o0040_T_014-juan-start
+    span:
+    - body
+    - 0
+    - 3569
+  label: 大乘集菩薩學論卷第十四
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6o0040_T_014-mulu-1
+    span:
+    - body
+    - 489
+    - 489
+  label: 12 治心品
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6o0040_T_014-mulu-2
+    span:
+    - body
+    - 489
+    - 489
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6o0040_T_015-juan-start
+    span:
+    - body
+    - 0
+    - 2390
+  label: 大乘集菩薩學論卷第十五
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6o0040_T_016-juan-start
+    span:
+    - body
+    - 0
+    - 2423
+  label: 大乘集菩薩學論卷第十六
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6o0040_T_016-mulu-1
+    span:
+    - body
+    - 1219
+    - 1219
+  label: 13 念處品
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6o0040_T_016-mulu-2
+    span:
+    - body
+    - 1219
+    - 1219
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6o0040_T_017-juan-start
+    span:
+    - body
+    - 0
+    - 1694
+  label: 大乘集菩薩學論卷第十七
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6o0040_T_017-mulu-1
+    span:
+    - body
+    - 950
+    - 950
+  label: 14 自性清淨品
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6o0040_T_017-mulu-2
+    span:
+    - body
+    - 950
+    - 950
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6o0040_T_018-juan-start
+    span:
+    - body
+    - 0
+    - 2765
+  label: 大乘集菩薩學論卷第十八
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6o0040_T_019-juan-start
+    span:
+    - body
+    - 0
+    - 2877
+  label: 大乘集菩薩學論卷第十九
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6o0040_T_019-mulu-1
+    span:
+    - body
+    - 2003
+    - 2003
+  label: 15 正命受用品
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6o0040_T_019-mulu-2
+    span:
+    - body
+    - 2003
+    - 2003
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6o0040_T_020-juan-start
+    span:
+    - body
+    - 0
+    - 2841
+  label: 大乘集菩薩學論卷第二十
+  type: juan
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6o0040_T_020-mulu-1
+    span:
+    - body
+    - 408
+    - 408
+  label: 16 增長勝力品
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6o0040_T_020-mulu-2
+    span:
+    - body
+    - 408
+    - 408
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6o0040_T_021-juan-start
+    span:
+    - body
+    - 0
+    - 3760
+  label: 大乘集菩薩學論卷第二十一
+  type: juan
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6o0040_T_021-mulu-1
+    span:
+    - body
+    - 2666
+    - 2666
+  label: 17 恭敬作禮品
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6o0040_T_021-mulu-2
+    span:
+    - body
+    - 2666
+    - 2666
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6o0040_T_022-juan-start
+    span:
+    - body
+    - 0
+    - 3394
+  label: 大乘集菩薩學論卷第二十二
+  type: juan
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6o0040_T_022-mulu-1
+    span:
+    - body
+    - 2812
+    - 2812
+  label: 18 念三寶品
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6o0040_T_022-mulu-2
+    span:
+    - body
+    - 2812
+    - 2812
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6o0040_T_023-juan-start
+    span:
+    - body
+    - 0
+    - 3816
+  label: 大乘集菩薩學論卷第二十三
+  type: juan
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6o0040_T_024-juan-start
+    span:
+    - body
+    - 0
+    - 3678
+  label: 大乘集菩薩學論卷第二十四
+  type: juan
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6o0040_T_025-juan-start
+    span:
+    - body
+    - 0
+    - 3632
+  label: 大乘集菩薩學論卷第二十五
+  type: juan
+  level: 1
+hash: sha256:1aa5df004e846b761160dab7213ba66d3c25d57eda9d4ddf133b13e68e9fd7b6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

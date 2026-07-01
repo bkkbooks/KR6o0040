@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6o0040/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大乘集菩薩學論
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T32/T32n1636.xml
+    old_id: T32n1636
+hash: sha256:9a85346f0b875ca170683de42a8314826a59474adaf1db7fa434657dfcc78f04
